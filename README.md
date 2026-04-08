@@ -23,23 +23,23 @@
 
 ---
 
-## 👩‍💻 `cat about_me.txt`
+## 👻 `cat about_me.txt`
 
 <img align="right" alt="coding" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
 ```yaml
 name      : Suryakala Yadav
-alias     : surya19ydv
 role      : Developer & DevOps Enthusiast
 location  : Mumbai, Maharashtra 🇮🇳
 ```
 
-- 🔭 Currently diving deep into **AWS, Kubernetes & Terraform**
-- 💻 Building full-stack apps with **Django, React & Node.js**
-- 🛠️ Crafting real-world **DevOps pipelines & cloud infra**
-- 🤝 Open to collaborate on **open-source & DevOps projects**
-- 💬 Talk to me about **Cloud, IaC, CI/CD, Containers & Web Dev**
-- ⚡ Motto: *"Write clean code today, thank yourself tomorrow"*
+🔭 Currently working on cloud and web-based projects  
+🌱 Learning and practicing AWS, Kubernetes, and Terraform  
+💻 Building full-stack apps using Django, React, and Node.js  
+🛠️ Exploring DevOps tools and creating basic CI/CD pipelines  
+🤝 Open to learning, collaboration, and open-source contributions  
+💬 Interested in Cloud, DevOps, and Web Development  
+⚡ Motto: "Keep learning, keep building"
 
 <br clear="right"/>
 
