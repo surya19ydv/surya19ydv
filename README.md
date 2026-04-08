@@ -77,15 +77,7 @@ location  : Mumbai, Maharashtra 🇮🇳
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 </p>
 
----
 
-## `$ kubectl get pods --all-namespaces`
-
-| 🚀 Project | 📝 Description | 🛠️ Stack 
-|---|---|---|
-| [Ansible-Nginx-AWS](https://github.com/surya19ydv/Ansible_Nginx_Awa_project) | Automated multi-server Nginx deployment on AWS EC2 | Ansible · AWS · Nginx
-| [Terraform-Ansible](https://github.com/surya19ydv/Terraform-Ansible) | AWS EC2 provisioning + Nginx config via Ansible | Terraform · Ansible · HCL
-| [MvcCrudWithAdoNetPagination](https://github.com/surya19ydv/MvcCrudWithAdoNetPagination) | MVC CRUD app with ADO.NET & Pagination | C# · .NET · ADO.NET
 
 ---
 
