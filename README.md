@@ -26,20 +26,19 @@
 ## 👻 `cat about_me.txt`
 
 <img align="right" alt="Coding" width="298" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
+
 ```yaml
 name      : Suryakala Yadav
 role      : Developer & DevOps Enthusiast
 location  : Mumbai, Maharashtra 🇮🇳
 ```
 
-🔭 Building scalable backend applications with Python, Django and REST APIs  
+🔭 Building scalable backend applications with Python, Django, and REST APIs  
 🌱 Learning AWS, Docker, Ansible, Terraform, and CI/CD  
 💻 Exploring Cloud Computing, DevOps, and Backend Development  
 ⚡ **Motto:** *"Keep Learning, Keep Building."*
 
 <br clear="right"/>
-
----
 
 ## `$ ls tech-stack/`
 
