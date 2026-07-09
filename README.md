@@ -33,14 +33,10 @@ role      : Developer & DevOps Enthusiast
 location  : Mumbai, Maharashtra 🇮🇳
 ```
 
-🔭 Currently working on cloud and web-based projects  
-🌱 Learning and practicing AWS, Ansible, and Terraform  
-💻 Building full-stack apps using Django, React, and Node.js  
-🛠️ Exploring DevOps tools and creating basic CI/CD pipelines  
-🤝 Open to learning, collaboration, and open-source contributions  
-💬 Interested in Cloud, DevOps, and Web Development  
-⚡ Motto: "Keep learning, keep building"
-
+🔭 Building backend and cloud-based applications with Python & Django
+🌱 Learning AWS, Docker, Ansible, Terraform, and CI/CD
+💻 Exploring Cloud Computing, DevOps, and Backend Development
+⚡ Motto: "Keep Learning, Keep Building."
 <br clear="right"/>
 
 ---
